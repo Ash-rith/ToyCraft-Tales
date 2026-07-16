@@ -1,11 +1,5 @@
 # 🎲 ToyCraft Tales: Tableau’s Vision into Toy Manufacturer Data
 
-**Team ID:** LTVIP2025TMID47570  
-**Project Members:**
-- Team Leader: Tadi Panish Reddy
-- Ashrith Seethamraju
-- Naidu Krishna Karthik
-- Ashutosh Kumar
 
 ---
 
